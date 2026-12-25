@@ -1,27 +1,27 @@
 ticker,asset_type,source_ticker,price_ars,mep_price,price_usd,raw_price_text,source_url,method,status,error,timestamp_argentina
-AE38D,BONO,AE38D,,,71.83,"71,83",https://app.doctacapital.com.ar/dashboard/market/HARD_DOLLAR/ticker/AE38D,Direct USD,OK,,2026-12-24 20:55:50
-AL29D,BONO,AL29D,,,54.4,"54,40",https://app.doctacapital.com.ar/dashboard/market/HARD_DOLLAR/ticker/AL29D,Direct USD,OK,,2026-12-24 20:55:50
-AL30D,BONO,AL30D,,,53.19,"53,19",https://app.doctacapital.com.ar/dashboard/market/HARD_DOLLAR/ticker/AL30D,Direct USD,OK,,2026-12-24 20:55:50
-AL35D,BONO,AL35D,,,69.38,"69,38",https://app.doctacapital.com.ar/dashboard/market/HARD_DOLLAR/ticker/AL35D,Direct USD,OK,,2026-12-24 20:55:50
-AN29D,BONO,AN29D,,,78.2,"78,20",https://app.doctacapital.com.ar/dashboard/market/HARD_DOLLAR/ticker/AN29D,Direct USD,OK,,2026-12-24 20:55:50
-BA7DD,BONO,BA7DD,,,65.5,"65,50",https://app.doctacapital.com.ar/dashboard/market/SUB_SOBERANO/ticker/BA7DD,Direct USD,OK,,2026-12-24 20:55:50
-GD30D,BONO,GD30D,,,55.86,"55,86",https://app.doctacapital.com.ar/dashboard/market/HARD_DOLLAR/ticker/GD30D,Direct USD,OK,,2026-12-24 20:55:50
-YM40D,BONO,YM40D,,,105.0,"105,00",https://app.doctacapital.com.ar/dashboard/market/HARD_DOLLAR/ticker/YM40D,Direct USD,OK,,2026-12-24 20:55:50
-YMCID,BONO,YMCID,,,95.29,"95,29",https://app.doctacapital.com.ar/dashboard/market/HARD_DOLLAR/ticker/YMCID,Direct USD,OK,,2026-12-24 20:55:50
-BRKB,CEDEAR/ACCION,BRKB,46980.0,1664.79,28.219775,"46.980,00",https://www.rava.com/perfil/BRKB,ARS / MEP,OK,,2026-12-24 20:55:50
-BYMA,CEDEAR/ACCION,BYMA,246.5,1664.79,0.148067,"246,50",https://www.rava.com/perfil/BYMA,ARS / MEP,OK,,2026-12-24 20:55:50
-DIA,CEDEAR/ACCION,DIA,44380.0,1664.79,26.658017,"44.380,00",https://www.rava.com/perfil/DIA,ARS / MEP,OK,,2026-12-24 20:55:50
-GOOGL,CEDEAR/ACCION,GOOGL,8885.0,1664.79,5.337009,"8.885,00",https://www.rava.com/perfil/GOOGL,ARS / MEP,OK,,2026-12-24 20:55:50
-IBIT,CEDEAR/ACCION,IBIT,4940.0,1664.79,2.967341,"4.940,00",https://www.rava.com/perfil/IBIT,ARS / MEP,OK,,2026-12-24 20:55:50
-LLY,CEDEAR/ACCION,LLY,42360.0,1664.79,25.444651,"42.360,00",https://www.rava.com/perfil/LLY,ARS / MEP,OK,,2026-12-24 20:55:50
-MELI,CEDEAR/ACCION,MELI,22360.0,1664.79,13.431123,"22.360,00",https://www.rava.com/perfil/MELI,ARS / MEP,OK,,2026-12-24 20:55:50
-META,CEDEAR/ACCION,META,54000.0,1664.79,32.436524,"54.000,00",https://www.rava.com/perfil/META,ARS / MEP,OK,,2026-12-24 20:55:50
-MSFT,CEDEAR/ACCION,MSFT,27300.0,1664.79,16.398465,"27.300,00",https://www.rava.com/perfil/MSFT,ARS / MEP,OK,,2026-12-24 20:55:50
-MSTR,CEDEAR/ACCION,MSTR,5790.0,1664.79,3.477916,"5.790,00",https://www.rava.com/perfil/MSTR,ARS / MEP,OK,,2026-12-24 20:55:50
-MU,CEDEAR/ACCION,MU,267475.0,1664.79,160.66591,"267.475,00",https://www.rava.com/perfil/MU,ARS / MEP,OK,,2026-12-24 20:55:50
-NFLX,CEDEAR/ACCION,NFLX,2406.0,1664.79,1.445227,"2.406,00",https://www.rava.com/perfil/NFLX,ARS / MEP,OK,,2026-12-24 20:55:50
-NU,CEDEAR/ACCION,NU,11780.0,1664.79,7.075968,"11.780,00",https://www.rava.com/perfil/NU,ARS / MEP,OK,,2026-12-24 20:55:50
-NVDA,CEDEAR/ACCION,NVDA,10410.0,1664.79,6.253041,"10.410,00",https://www.rava.com/perfil/NVDA,ARS / MEP,OK,,2026-12-24 20:55:50
-QQQ,CEDEAR/ACCION,QQQ,59850.0,1664.79,35.95048,"59.850,00",https://www.rava.com/perfil/QQQ,ARS / MEP,OK,,2026-12-24 20:55:50
-SPY,CEDEAR/ACCION,SPY,21710.0,1664.79,13.040684,"21.710,00",https://www.rava.com/perfil/SPY,ARS / MEP,OK,,2026-12-24 20:55:50
-YPFD,CEDEAR/ACCION,YPFD,6650.0,1664.79,3.994498,"6.650,00",https://www.rava.com/perfil/YPFD,ARS / MEP,OK,,2026-12-24 20:55:50
+AE38D,BONO,AE38D,,,71.83,"71,83",https://app.doctacapital.com.ar/dashboard/market/HARD_DOLLAR/ticker/AE38D,Direct USD,OK,,2026-12-25 20:43:02
+AL29D,BONO,AL29D,,,54.4,"54,40",https://app.doctacapital.com.ar/dashboard/market/HARD_DOLLAR/ticker/AL29D,Direct USD,OK,,2026-12-25 20:43:02
+AL30D,BONO,AL30D,,,53.19,"53,19",https://app.doctacapital.com.ar/dashboard/market/HARD_DOLLAR/ticker/AL30D,Direct USD,OK,,2026-12-25 20:43:02
+AL35D,BONO,AL35D,,,69.38,"69,38",https://app.doctacapital.com.ar/dashboard/market/HARD_DOLLAR/ticker/AL35D,Direct USD,OK,,2026-12-25 20:43:02
+AN29D,BONO,AN29D,,,78.2,"78,20",https://app.doctacapital.com.ar/dashboard/market/HARD_DOLLAR/ticker/AN29D,Direct USD,OK,,2026-12-25 20:43:02
+BA7DD,BONO,BA7DD,,,65.5,"65,50",https://app.doctacapital.com.ar/dashboard/market/SUB_SOBERANO/ticker/BA7DD,Direct USD,OK,,2026-12-25 20:43:02
+GD30D,BONO,GD30D,,,55.86,"55,86",https://app.doctacapital.com.ar/dashboard/market/HARD_DOLLAR/ticker/GD30D,Direct USD,OK,,2026-12-25 20:43:02
+YM40D,BONO,YM40D,,,105.0,"105,00",https://app.doctacapital.com.ar/dashboard/market/HARD_DOLLAR/ticker/YM40D,Direct USD,OK,,2026-12-25 20:43:02
+YMCID,BONO,YMCID,,,95.29,"95,29",https://app.doctacapital.com.ar/dashboard/market/HARD_DOLLAR/ticker/YMCID,Direct USD,OK,,2026-12-25 20:43:02
+BRKB,CEDEAR/ACCION,BRKB,46980.0,1664.79,28.219775,"46.980,00",https://www.rava.com/perfil/BRKB,ARS / MEP,OK,,2026-12-25 20:43:02
+BYMA,CEDEAR/ACCION,BYMA,246.5,1664.79,0.148067,"246,50",https://www.rava.com/perfil/BYMA,ARS / MEP,OK,,2026-12-25 20:43:02
+DIA,CEDEAR/ACCION,DIA,44380.0,1664.79,26.658017,"44.380,00",https://www.rava.com/perfil/DIA,ARS / MEP,OK,,2026-12-25 20:43:02
+GOOGL,CEDEAR/ACCION,GOOGL,8885.0,1664.79,5.337009,"8.885,00",https://www.rava.com/perfil/GOOGL,ARS / MEP,OK,,2026-12-25 20:43:02
+IBIT,CEDEAR/ACCION,IBIT,4940.0,1664.79,2.967341,"4.940,00",https://www.rava.com/perfil/IBIT,ARS / MEP,OK,,2026-12-25 20:43:02
+LLY,CEDEAR/ACCION,LLY,42360.0,1664.79,25.444651,"42.360,00",https://www.rava.com/perfil/LLY,ARS / MEP,OK,,2026-12-25 20:43:02
+MELI,CEDEAR/ACCION,MELI,22360.0,1664.79,13.431123,"22.360,00",https://www.rava.com/perfil/MELI,ARS / MEP,OK,,2026-12-25 20:43:02
+META,CEDEAR/ACCION,META,54000.0,1664.79,32.436524,"54.000,00",https://www.rava.com/perfil/META,ARS / MEP,OK,,2026-12-25 20:43:02
+MSFT,CEDEAR/ACCION,MSFT,27300.0,1664.79,16.398465,"27.300,00",https://www.rava.com/perfil/MSFT,ARS / MEP,OK,,2026-12-25 20:43:02
+MSTR,CEDEAR/ACCION,MSTR,5790.0,1664.79,3.477916,"5.790,00",https://www.rava.com/perfil/MSTR,ARS / MEP,OK,,2026-12-25 20:43:02
+MU,CEDEAR/ACCION,MU,267475.0,1664.79,160.66591,"267.475,00",https://www.rava.com/perfil/MU,ARS / MEP,OK,,2026-12-25 20:43:02
+NFLX,CEDEAR/ACCION,NFLX,2406.0,1664.79,1.445227,"2.406,00",https://www.rava.com/perfil/NFLX,ARS / MEP,OK,,2026-12-25 20:43:02
+NU,CEDEAR/ACCION,NU,11780.0,1664.79,7.075968,"11.780,00",https://www.rava.com/perfil/NU,ARS / MEP,OK,,2026-12-25 20:43:02
+NVDA,CEDEAR/ACCION,NVDA,10410.0,1664.79,6.253041,"10.410,00",https://www.rava.com/perfil/NVDA,ARS / MEP,OK,,2026-12-25 20:43:02
+QQQ,CEDEAR/ACCION,QQQ,59850.0,1664.79,35.95048,"59.850,00",https://www.rava.com/perfil/QQQ,ARS / MEP,OK,,2026-12-25 20:43:02
+SPY,CEDEAR/ACCION,SPY,21710.0,1664.79,13.040684,"21.710,00",https://www.rava.com/perfil/SPY,ARS / MEP,OK,,2026-12-25 20:43:02
+YPFD,CEDEAR/ACCION,YPFD,6650.0,1664.79,3.994498,"6.650,00",https://www.rava.com/perfil/YPFD,ARS / MEP,OK,,2026-12-25 20:43:02
